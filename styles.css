@@ -1,0 +1,123 @@
+:root {
+  --night: #0b1b30;
+  --sand: #ffc27d;
+  --paper: #fbfaf6;
+  --ink: #12263c;
+  --muted: #45586b;
+  --line: #d6dcd9;
+  --link: #095968;
+  --serif: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+}
+* {box-sizing: border-box}
+body {margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; -webkit-font-smoothing: antialiased}
+a {color: var(--link); text-underline-offset: .23em; text-decoration-thickness: 1px}
+a:hover {text-decoration-thickness: 2px}
+a:focus-visible {outline: 3px solid #da7027; outline-offset: 5px; border-radius: 2px}
+.skip {position: absolute; top: -20rem; left: 1rem; background: white; z-index: 2; padding: .8rem}
+.skip:focus {top: 1rem}
+h1,h2,h3,p,ol {margin: 0}
+h1,h2 {font-family: var(--serif); font-weight: 400; line-height: 1.07; letter-spacing: -.046em; text-wrap: balance}
+h1 {font-size: clamp(3.7rem, 6.7vw, 6.2rem)}
+h2 {font-size: clamp(2.35rem, 3.7vw, 3.4rem)}
+h3 {font-size: 1.21rem; line-height: 1.38; letter-spacing: -.027em}
+p {text-wrap: pretty}
+.wrap {width: min(86%, 73rem); margin-inline: auto}
+header, .sky {background: var(--night); color: var(--paper)}
+.bar,.end,.brand,.bar nav,.end nav,.actions,.actions a {display: flex; align-items: center}
+.bar,.end {justify-content: space-between; gap: 1rem}
+.bar {padding-block: 1.38rem; border-bottom: 1px solid #ffffff26}
+.brand {font-size: 1.24rem; font-weight: 600; letter-spacing: -.035em; gap: .6rem; color: inherit; text-decoration: none}
+.emblem {color: #b1e0df}
+.bar nav,.end nav {gap: clamp(1.1rem,3vw,2.35rem)}
+.bar nav a,.end nav a {font-size: .95rem; color: inherit; text-decoration: none}
+.bar nav a {color: #c3d3df}
+.bar nav a[aria-current],.bar nav a:hover {color: #fff; text-decoration: underline var(--sand) 2px; text-underline-offset: .62em}
+.end nav a:hover {text-decoration: underline}
+.hero {display: grid; grid-template-columns: 53% 47%; align-items: center; padding-block: 1.35rem 1.65rem}
+.intro {padding-block: 2.9rem}
+.orbit {display: block; width: 100%; height: auto}
+.tag,aside h2 {font: 600 .78rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .145em}
+.tag {color: var(--sand); margin-bottom: 1.3rem; display: flex; gap: .8rem; align-items: center}
+.tag::before {content: ""; width: 1.8rem; height: 1px; background: currentColor}
+.lead {font-size: clamp(1.14rem,1.54vw,1.4rem); line-height: 1.55; margin-top: 1.28rem; max-width: 34rem; color: #cfdae4}
+.actions {gap: .65rem 1.75rem; flex-wrap: wrap; margin-top: 2.1rem}
+.actions a {gap: .72rem; color: white; text-decoration: none; font-weight: 600; padding-block: .77rem; line-height: 1.5}
+.actions a:first-child {padding-inline: 1.3rem; color: var(--night); background: var(--sand); border-radius: .4rem}
+.actions a:first-child:hover {background: #ffd9a1}
+.actions a+a:hover {text-decoration: underline}
+.process {padding-block: 3.75rem 4.5rem}
+.process ol {list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3,1fr); gap: 3.4rem; margin-block: 2.25rem 3.4rem}
+.process li {border-top: 1px solid var(--line); padding-top: 1.5rem}
+.process li svg {display: block; margin-bottom: .9rem; color: var(--link)}
+.process p {color: var(--muted); margin-top: .6rem; font-size: 1.055rem}
+.note {background: #e8f0ee; border-left: 3px solid #387a82; padding: 1.55rem 2rem}
+.note p {max-width: 59rem}
+.end {border-top: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: .91rem}
+.heading {padding-block: 3.6rem 3.9rem}
+.heading h1 {font-size: clamp(3.1rem,5.6vw,5rem)}
+.heading .tag {margin-bottom: 1rem}
+.date {color: #c3d3df; margin-top: 1rem; font-size: 1rem}
+.reading {display: grid; grid-template-columns: 26% 1fr; gap: 7%; padding-block: 4rem 5rem}
+aside nav {position: sticky; top: 2rem}
+aside h2 {color: var(--link); margin-bottom: 1.1rem}
+aside ol {list-style: none; border-left: 1px solid #acbebb; padding: 0 0 0 1.1rem}
+aside li+li {margin-top: .65rem}
+aside a {text-decoration: none; color: var(--muted); display: inline-block}
+aside a:hover {text-decoration: underline; color: var(--link)}
+article {max-width: 44rem; min-width: 0}
+article section {padding: 2rem 0 2.35rem; border-top: 1px solid var(--line)}
+article section:first-child {border: 0; padding-top: 0}
+article h2 {font-size: clamp(1.9rem,2.6vw,2.45rem); line-height: 1.17; letter-spacing: -.03em; scroll-margin-top: 2rem}
+article p {font-size: 1.1rem; line-height: 1.7; color: #304459; margin-top: 1.05rem}
+code {font: .93em var(--mono); background: #e4eeec; padding: .1em .3em; border-radius: .25rem; white-space: nowrap}
+.back {font-weight: 600}
+@media(max-width: 990px) {
+  .wrap {width: 90%}
+  .process ol {gap: 1.8rem}
+  .lead {font-size: 1.1rem}
+  .actions {gap: .65rem 1.1rem}
+  .actions a {font-size: .95rem}
+  .reading {grid-template-columns: 28% 1fr; gap: 5%}
+}
+@media(max-width: 780px) {
+  .wrap {width: 88%}
+  .hero {grid-template-columns: 1fr; padding-block: 2.85rem 1rem; gap: .85rem}
+  .intro {padding: 0}
+  .orbit {width: min(95%,22.5rem); justify-self: center}
+  .bar,.end {flex-direction: column; align-items: start; gap: 1.16rem}
+  .bar {padding-block: 1.06rem 1.25rem}
+  .bar nav,.end nav {gap: .85rem 1.25rem; flex-wrap: wrap}
+  .bar nav a,.end nav a {font-size: .9rem}
+  h1 {font-size: clamp(2.6rem,11.8vw,4.2rem)}
+  .lead {margin-top: 1rem}
+  .tag {font-size: .74rem; margin-bottom: 1rem}
+  .actions {margin-top: 1.6rem}
+  .actions a:first-child {padding-inline: 1rem}
+  .process,.reading {padding-block: 2.6rem}
+  .process ol {grid-template-columns: 1fr; gap: 1.35rem; margin-block: 1.65rem 2rem}
+  .process li {display: grid; grid-template-columns: auto 1fr; align-items: start; column-gap: 1rem; padding-top: 1.35rem}
+  .process li svg {grid-row: span 2; width: 1.52rem}
+  .process p {font-size: 1rem; margin-top: .38rem}
+  .note {padding: 1.25rem}
+  .heading {padding-block: 2.65rem}
+  .reading {display: block}
+  aside {margin-bottom: 2.5rem}
+  aside nav {position: static}
+  article p {font-size: 1.025rem}
+  .end {padding-block: 1.4rem}
+}
+@media(max-width: 390px) {
+  .bar nav,.end nav {gap: .6rem .92rem}
+  .bar nav a,.end nav a {font-size: .84rem}
+  .actions a {font-size: .875rem}
+  .actions {column-gap: .9rem}
+  .actions a:first-child {padding-inline: .82rem}
+}
+@media print {
+  .sky,header,.tag,.date,.bar,.lead,.brand {color: black; background: white}
+  header,aside,.orbit,.actions,.back,footer {display: none}
+  .heading,.process,.reading,.hero {padding: 1rem 0; display: block}
+  h1,h2,h3 {break-after: avoid}
+  article {max-width: none}
+}
