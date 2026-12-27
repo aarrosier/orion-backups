@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0b1b30">
+<meta name="description" content="How Orion Backups handles project files, Google Drive access, account permissions, retention and deletion.">
+<title>Privacy policy · Orion Backups</title>
+<link rel="canonical" href="https://aarrosier.github.io/orion-backups/privacy/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><svg class="emblem" width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<circle cx="20" cy="20" r="12.4" stroke="currentColor" stroke-width="2"/>
+<ellipse cx="20" cy="20" rx="20.7" ry="6.5" transform="rotate(-36 20 20)" stroke="currentColor" stroke-width="1.8"/>
+<circle cx="30.4" cy="13.4" r="4" fill="#ffc27d" stroke="var(--night)" stroke-width="1.5"/></svg>Orion Backups</a>
+<nav aria-label="Main"><a href="../">Overview</a><a href="../privacy/" aria-current="page">Privacy policy</a><a href="../terms/">Terms of service</a></nav>
+</div></header>
+<main id="main">
+<div class="sky"><div class="wrap heading">
+<p class="tag">Orion Backups</p>
+<h1>Privacy policy</h1>
+<p class="date">Last updated <time datetime="2026-12-27">27 December 2026</time></p>
+</div></div>
+<div class="wrap reading">
+<aside><nav aria-label="On this page"><h2>On this page</h2><ol><li><a href="#access">Google Drive access</a></li><li><a href="#storage">Encryption and storage</a></li><li><a href="#sharing">Use and sharing</a></li><li><a href="#control">Retention and deletion</a></li><li><a href="#visitors">Website visitors</a></li><li><a href="#contact">Questions and requests</a></li></ol></nav></aside>
+<article aria-label="Privacy policy">
+<section aria-labelledby="access"><h2 id="access">Google Drive access</h2>
+<p>Orion Backups is a private utility for one operator. It requests the Google Drive <code>drive.file</code> permission to work with files it creates and files the operator explicitly opens with or makes available to the app. This permission does not give the utility general access to the rest of Drive.</p>
+<p>The utility reads file and folder identifiers, names, sizes and other metadata to find the backup repository, transfer encrypted data and check stored snapshots. It also creates and removes temporary lock files to coordinate access, and downloads the data needed for verification and recovery.</p>
+</section>
+<section aria-labelledby="storage"><h2 id="storage">Encryption and storage</h2>
+<p>The operator selects local project files for backup. The utility encrypts the file contents and snapshot information on the operator’s computer before upload. Google stores the encrypted objects in the operator’s Drive account and can process storage metadata such as object sizes and upload times.</p>
+<p>The computer keeps authorisation tokens in access-restricted files so scheduled jobs can run. Backup records, diagnostic logs and local caches may contain file references, times, identifiers and error details. Restoring a file creates a readable copy on the destination computer.</p>
+</section>
+<section aria-labelledby="sharing"><h2 id="sharing">Use and sharing</h2>
+<p>The utility uses Google account permissions and Drive data solely to store, check and recover the operator’s backups. It sends backup data to Google Drive. It does not sell Google user data, share it with advertisers or use it to train AI models.</p>
+<p>Google handles its services under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> describes the limits Google places on the use and transfer of this data.</p>
+</section>
+<section aria-labelledby="control"><h2 id="control">Retention and deletion</h2>
+<p>Encrypted snapshots remain in Drive until the operator removes them. Scheduled backups keep older snapshots. When the operator removes a snapshot, shared data may remain in use by other snapshots. Unused data can remain until the operator runs a separate cleanup. The operator manages the retention of local logs, caches, credentials and restored copies separately.</p>
+<p>The operator can revoke access in <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revocation stops future authorised access. It leaves the existing archives in place.</p>
+<p>To remove backup data, the operator can retire snapshots using the backup software or remove the dedicated archive from Drive, then empty the relevant items from Drive’s bin. To remove local data, the operator can delete the saved credentials, caches, logs and restored copies from the computer.</p>
+</section>
+<section aria-labelledby="visitors"><h2 id="visitors">Website visitors</h2>
+<p>This site has no sign-in, forms, analytics scripts or advertising cookies. Viewing a page gives the site no access to Google Drive. GitHub Pages hosts the site and records visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> for details.</p>
+</section>
+<section aria-labelledby="contact"><h2 id="contact">Questions and requests</h2>
+<p>For questions about Google account access or a request to delete data, contact the operator using the support email shown on the Google consent screen. Include only the details needed to identify your request. Never send a password, access token, encryption key or backup file.</p>
+</section>
+<a class="back" href="#main">Back to top ↑</a>
+</article>
+</div>
+</main>
+<footer><div class="wrap end"><span>© 2026 Orion Backups</span><nav aria-label="Footer"><a href="../">Overview</a><a href="../privacy/" aria-current="page">Privacy policy</a><a href="../terms/">Terms of service</a></nav></div></footer>
+</body>
+</html>
